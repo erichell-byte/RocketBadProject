@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ff9e3f94cc1b477686a92861e2a3729, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  gameOrientationIsPerspective: 1
+  score: 0
+  currentSkinIndex: 0
+  skins:
+  - index: 1
+    cost: 1
+    isMy: 0
+    icon: {fileID: 21300000, guid: 057881fe5ad484b9d8450e7cb11b98c1, type: 3}
+  - index: 2
+    cost: 2
+    isMy: 0
+    icon: {fileID: 21300000, guid: a0a865284ac0e4908b8e3cea3b2e933c, type: 3}
+  - index: 3
+    cost: 3
+    isMy: 0
+    icon: {fileID: 21300000, guid: 43118190af2e74c6eb85bd1f36ba2c8c, type: 3}
+  soundIsOff: 0
